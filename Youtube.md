@@ -1,9 +1,11 @@
 # YouTube
-
+This Wiki is for all things YouTube. Live Stream, Playlists, and Clips.
 
 # Live Stream
 
 # Playlists
+Playlist are created for every 
+
 
 # Clips
 
@@ -34,12 +36,12 @@
 ## Sermons
 
 #### Format: 
-`"Sermon Topic" - Preacher name - Sermon/Проповедь`
+`"Sermon Topic" - Preacher name`
 
 #### Examples:
-> "Jesus Is The Best" - Bob Smith - Sermon
+> "Jesus Is The Best" - Bob Smith
 
-> "Иисус - лучший" - Боб Смит - Проповедь
+> "Иисус - лучший" - Боб Смит
 
 
 ## For Unlisted Clips
