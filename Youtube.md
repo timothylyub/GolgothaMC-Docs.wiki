@@ -9,7 +9,8 @@
 
 ## Songs
 
-**Format:** `"Song name" - Song Type`
+#### Format: 
+`"Song name" - Song Type`
 
 **Song Types:**
 - English: Solo, Duet, Group Song, Choir  
@@ -22,7 +23,8 @@
 
 ## Poems
 
-**Format:** `"Poem topic/name" - Poem/Стихотворение`
+#### Format: 
+`"Poem topic/name" - (Poem, Стих)`
 
 #### Examples:
 > "Jesus Is The Best" - Poem
@@ -31,8 +33,8 @@
 
 ## Sermons
 
-### For Public Sermons
-**Format:** `"Sermon Topic" - Preacher name - Sermon/Проповедь`
+#### Format: 
+`"Sermon Topic" - Preacher name - Sermon/Проповедь`
 
 #### Examples:
 > "Jesus Is The Best" - Bob Smith - Sermon
@@ -43,19 +45,19 @@
 ## For Unlisted Clips
 This is for clips that will be unlisted. They can still be named conventionally but it is just extra work and not worth it for unlisted clips
 
-**Format:** `(Date) (Day) (Time) - (Item Type)`
+#### Format:
+`(Date) (Day) (Time) - (Item Type)`
 
 **Item Types:** Sermon, Проповедь, Solo, Duet, Group Song, Choir, Соло, Дуэт, Групповая Песня, Хор, Poem, Стих
 
-**Examples:** 
-
+#### Examples:
 > 05/21/2023 Sunday 10am - Sermon
 
 > 05/21/2023 Sunday 10am - Стих
 
 > 05/21/2023 Sunday 10am - Group Song
 
-##  Clip Description
+## Clip Description
 
 Each clip should follow this description convention. 
 
@@ -66,7 +68,7 @@ The description should contain:
 - Church info
 
 
-### Description Example
+#### Description Example
 ```
 Church Service: 05/21/2023 Sunday 10am
 Full Service: https://youtube.com/live/8z340sI2fHs
