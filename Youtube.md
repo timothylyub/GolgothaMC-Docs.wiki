@@ -3,6 +3,40 @@ This Wiki is for all things YouTube. Live Stream, Playlists, and Clips.
 
 # Live Stream
 
+## Live Stream  Title/Description
+
+####  Live Stream Title Format
+
+
+
+
+#### Title Examples
+`06/09/2024 Воскресное Утреннее Служение 10am`
+
+`06/07/2024 Молитвенное Вечернее Служение 7pm`
+
+#### Description Examples
+```
+Воскресное Утреннее Служение - Full Service
+
+Service Date: 06/09/2024 @ 10 am
+
+Donate: https://golgothamc.org/donate
+
+Golgotha Missionary Church - Sacramento, CA
+https://golgothamc.org/
+```
+```
+Молитвенное Вечернее Служение - Full Service
+
+Service Date: 06/07/2024 @ 7 pm
+
+Donate: https://golgothamc.org/donate
+
+Golgotha Missionary Church - Sacramento, CA
+https://golgothamc.org/
+```
+
 # Playlists
 Every Service will have its own dedicated playlist with all of the program items in it.
 
@@ -98,12 +132,13 @@ The description should contain:
 
 #### Description Example
 ```
-Church Service: 05/21/2023 Sunday 10am
+Service: 05/21/2023 Sunday 10am
 Full Service: https://youtube.com/live/8z340sI2fHs
 
 Service Clips: https://youtube.com/playlist/8z340sI2fHs
 
 Donate: https://golgothamc.org/donate
-Golgotha Missionary Church - Sacramento, CA, USA
+
+Golgotha Missionary Church - Sacramento, CA
 https://golgothamc.org/
 ```
